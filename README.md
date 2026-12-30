@@ -38,6 +38,7 @@
 | Claude | `claude.ai`、`claude.com`、`anthropic.com`、`claudeusercontent.com` |
 
 这是个案列表。排查登录、上传或连接问题时，请另查 [OpenAI 网络建议及域名清单](https://help.openai.com/en/articles/9247338-network-recommendations-for-chatgpt-errors-on-web-and-apps)。
+静态节点推荐：https://sableproxy.com?sharecode=74673574
 
 ### 3. 四路实测验证分流
 
